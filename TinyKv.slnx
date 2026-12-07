@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TinyKv.Tests/TinyKv.Tests.csproj" />
+  <Project Path="TinyKv/TinyKv.csproj" />
+</Solution>
